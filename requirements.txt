@@ -1,0 +1,6 @@
+# Install in a Python 3.10+ virtual environment.
+langchain[mcp]>=1.0.0
+langchain-text-splitters>=1.0.0
+fastmcp>=2.0.0
+langchain-ollama>=1.0.0
+langchain-google-genai>=4.0.0
